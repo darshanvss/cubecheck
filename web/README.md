@@ -26,7 +26,7 @@ The models aren't in git. `npm run build` (and `npm run fetch-models`) downloads
 | `src/components/checker.tsx` | the check page; `scramble-source.tsx` the paste / PDF picker, `follow-panel.tsx` follow-along, `poly-net.tsx` the other puzzles' flat pictures |
 | `src/app/test` | `/test`: the browser against Python on test renders of every size (not linked) |
 
-`/support` redirects to https://cubing.in/support; no payment code or keys live here.
+`/support` redirects to https://cubing.in/support/cubecheck, the cubing.in checkout for CubeCheck; no payment code or keys live here.
 
 ## Checking the browser against Python
 

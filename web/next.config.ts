@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
     return [{ source: "/models/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=86400, must-revalidate" }] }];
   },
   async redirects() {
-    return [{ source: "/support/:path*", destination: "https://cubing.in/support", permanent: true }];
+    return [{ source: "/support/:path*", destination: "https://cubing.in/support/cubecheck", permanent: true }];
   },
 };
 
